@@ -33,12 +33,17 @@
     <section id="signup" class="card signup-card">
       <h2>Sign up</h2>
       <p>Just your name. That is the whole form. Teams get drawn at launch night so you do not need a partner, a set of darts, or any idea what "double out" means.</p>
-      <form id="signup-form" autocomplete="off">
+      <form id="signup-form" method="POST" action="#" autocomplete="off">
         <label for="player-name">Your name</label>
         <div class="form-row">
-          <input id="player-name" name="name" type="text" inputmode="text" maxlength="60" placeholder="e.g. Sam from 3C" required>
+          <input id="player-name" name="name" type="text" inputmode="text" minlength="2" maxlength="60" placeholder="e.g. Sam from 3C" required>
           <button type="submit" class="btn">I'm in</button>
         </div>
+        <input type="hidden" name="_subject" id="signup-subject" value="Darts league signup">
+        <input type="hidden" name="previous_signups" id="prev-signups" value="(roster did not load)">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://guidinglight-vets.github.io/darts-league/?joined=1#signup">
         <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
         <p id="signup-msg" class="signup-msg" role="status"></p>
       </form>

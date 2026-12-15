@@ -9,7 +9,8 @@ Static site for the apartment complex two person darts league. Signup, league fo
 - `index.html` is the signup + league home page.
 - `rules.html` is the full league format and rulebook (printable).
 - `data/league.json` is the single source of truth for everything that changes: players, teams, schedule, results, champions. Edit it, push to `main`, and GitHub Pages redeploys automatically (give it a minute or two, plus up to 10 minutes of CDN cache).
-- `app.js` renders everything from that JSON and handles the signup form. The signup backend is configured in the `SIGNUP` constant at the top.
+- `app.js` renders everything from that JSON and handles the signup form. The form POSTs to a FormSubmit relay, which emails each signup to the commissioner.
+- Every signup email also includes a `previous_signups` list: the roster as published in `data/league.json` at the moment that person submitted. Keep the roster file current as signup emails arrive and each new email will carry the complete list so far.
 
 ## Updating the data
 

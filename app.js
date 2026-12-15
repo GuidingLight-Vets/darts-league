@@ -1,13 +1,5 @@
 /* Flights Club league site */
 
-/* Signup backend. mode: "pending" until the inbox is wired up,
-   then "formsubmit" with the endpoint set, or "contact" with a note. */
-const SIGNUP = {
-  mode: "pending",
-  endpoint: "",
-  contactNote: ""
-};
-
 const $ = (sel) => document.querySelector(sel);
 
 /* ---------- data load ---------- */
@@ -195,53 +187,35 @@ function initSignup() {
   const form = $("#signup-form");
   if (!form) return;
 
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const nameInput = $("#player-name");
-    const honey = form.querySelector('[name="_honey"]');
-    const name = nameInput.value.trim();
+  /* The form does a native POST to the relay and bounces back here
+     with ?joined=1. JS only adds the welcome-back message. */
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("joined") === "1") {
+    setMsg("You're on the list! Watch this page for launch night details. 🎯", "ok");
+    history.replaceState(null, "", window.location.pathname + "#signup");
+  }
 
-    if (honey && honey.value) return; /* bot */
-    if (name.length < 2) {
-      setMsg("Give us at least a couple of letters.", "err");
-      return;
-    }
+  /* Relay endpoint, base64 to keep the address out of plain-text scrapes. */
+  form.action = "https://formsubmit.co/" + atob("eWFzaHVhLmJyb29tZmllbGRAZ21haWwuY29t");
 
-    if (SIGNUP.mode === "pending") {
-      setMsg("Signups are being switched on right now. Check back in a bit, your name is not saved yet.", "warn");
-      return;
-    }
-
-    if (SIGNUP.mode === "contact") {
-      setMsg(SIGNUP.contactNote || "Send your name to the commissioner to get on the list.", "warn");
-      return;
-    }
-
-    if (SIGNUP.mode === "formsubmit") {
-      const btn = form.querySelector("button");
-      btn.disabled = true;
-      setMsg("Sending...", "");
-      try {
-        const res = await fetch(SIGNUP.endpoint, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({
-            name: name,
-            _subject: "Darts league signup: " + name,
-            _template: "table"
-          })
-        });
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        setMsg("You're in, " + name + ". Watch for launch night details on this page. 🎯", "ok");
-        nameInput.value = "";
-      } catch (err) {
-        console.error(err);
-        setMsg("That did not go through. Try again, or tell the commissioner in person.", "err");
-      } finally {
-        btn.disabled = false;
-      }
-    }
+  form.addEventListener("submit", () => {
+    const name = $("#player-name").value.trim();
+    const subject = $("#signup-subject");
+    if (subject && name) subject.value = "Darts league signup: " + name;
+    setMsg("Sending your name down the lane...", "");
   });
+}
+
+/* Each signup email carries the roster as published at submit time,
+   so the commissioner sees every prior signup in the same email. */
+function primeSignupContext(d) {
+  const prev = $("#prev-signups");
+  if (!prev) return;
+  if (d.players.length) {
+    prev.value = d.players.length + " already on the roster: " + d.players.join(", ");
+  } else {
+    prev.value = "none yet, this is the first signup";
+  }
 }
 
 /* ---------- boot ---------- */
@@ -250,6 +224,7 @@ function initSignup() {
   initSignup();
   const d = await loadLeague();
   if (!d) return;
+  primeSignupContext(d);
   renderIdentity(d);
   renderRoster(d);
   renderTeams(d);
