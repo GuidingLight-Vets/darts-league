@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>League Rules · Flights Club</title>
+  <meta name="description" content="Full format and rules for the Flights Club two person team darts league.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎯</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="rules-page">
+
+  <nav class="rules-nav">
+    <a href="index.html">← Back to signup</a>
+  </nav>
+
+  <header class="hero rules-hero">
+    <h1>League Rules</h1>
+    <p class="tagline" data-league-name>Flights Club</p>
+    <p class="hero-sub">Everything you need to know, including how to actually play darts. Print it, argue about it, tape it next to the board.</p>
+  </header>
+
+  <main>
+
+    <section class="card">
+      <h2>The league at a glance</h2>
+      <table class="glance-table">
+        <tbody>
+          <tr><td>Teams</td><td>2 players each, drawn at launch night for balance</td></tr>
+          <tr><td>Season</td><td>Round robin: every team plays every team</td></tr>
+          <tr><td>Match</td><td>Best of 5 legs, first to 3 wins</td></tr>
+          <tr><td>Games</td><td>501 doubles, 301 singles, Cricket doubles</td></tr>
+          <tr><td>Night</td><td>One match a week, about an hour, done by 10 pm</td></tr>
+          <tr><td>Playoffs</td><td>Top 4 teams: semifinals, then a best of 7 final</td></tr>
+          <tr><td>Cost</td><td>Free. Glory only.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" id="teams-rule">
+      <h2><span class="rule-num">1</span>Signup and team formation</h2>
+      <p>Everyone signs up solo, name only, on the league site. You do not need a partner and you cannot bring one: teams are drawn, and that is the point. Signups close the day before launch night.</p>
+      <p><strong>Launch night draw.</strong> Every player throws 9 darts (three turns of three) at the board, aiming at whatever they like. Total points scored is your seed number. Then we pair from the outside in: the top seed teams up with the bottom seed, the 2nd seed with the 2nd to last, and so on until everyone has a partner.</p>
+      <p>This is the great equalizer. If you have never touched a dart, you will be carried by someone who has, and vice versa. Every team walks out of launch night with a real chance to win the whole thing.</p>
+      <p><strong>Team names.</strong> Each team picks a name at launch night before leaving. Keep it printable. If a team cannot agree, the commissioner assigns one, and the commissioner is not kind.</p>
+      <p><strong>Odd number of signups?</strong> The last two seeds plus the middle seed form one team of three. They rotate: each week, the two listed on the schedule play, and nobody may play three weeks in a row while a teammate sits.</p>
+      <p><strong>Late signups</strong> join the Super Sub pool (see rule 6) and get first claim on a team spot next season.</p>
+    </section>
+
+    <section class="card" id="season">
+      <h2><span class="rule-num">2</span>Season structure</h2>
+      <p>The season is a <strong>round robin</strong>: every team plays every other team once. Standings decide playoff seeding.</p>
+      <table>
+        <thead><tr><th>Teams signed up</th><th>Format</th><th>Rough length</th></tr></thead>
+        <tbody>
+          <tr><td>3 to 4 teams</td><td>Play everyone twice (double round robin)</td><td>4 to 6 weeks</td></tr>
+          <tr><td>5 to 7 teams</td><td>Single round robin, top 4 playoffs</td><td>5 to 8 weeks</td></tr>
+          <tr><td>8 or more teams</td><td>Single round robin, top 4 playoffs</td><td>7 to 11 weeks</td></tr>
+        </tbody>
+      </table>
+      <p>League night is weekly. With one board, three matches fit in a night (roughly 7:00, 7:50, and 8:40 start slots). If a week has more matches than slots, the overflow match gets played any other day that week that both teams agree on, as long as the result is reported by the next league night.</p>
+      <p><strong>Rescheduling:</strong> any match may be moved inside its week if both teams agree. A match nobody manages to play by the following league night is a forfeit for whichever team dodged harder, commissioner's call.</p>
+    </section>
+
+    <section class="card" id="match">
+      <h2><span class="rule-num">3</span>Match night: best of 5 legs</h2>
+      <p>A match is <strong>first to 3 legs</strong>. Before the match, each team privately writes down its player order (#1 and #2) for the singles legs, then both are revealed at once. No peeking and reshuffling.</p>
+      <table class="legs-table">
+        <tbody>
+          <tr><th>Leg 1</th><td>Doubles 501</td><td class="muted">All four players, teams alternate throwers</td></tr>
+          <tr><th>Leg 2</th><td>Singles 301</td><td class="muted">#1 vs #1</td></tr>
+          <tr><th>Leg 3</th><td>Singles 301</td><td class="muted">#2 vs #2</td></tr>
+          <tr><th>Leg 4</th><td>Doubles Cricket</td><td class="muted">All four players</td></tr>
+          <tr><th>Leg 5</th><td>Doubles 301</td><td class="muted">Only at 2 legs each. Sudden death.</td></tr>
+        </tbody>
+      </table>
+      <p>If a team wins the first three legs, the match is over. Legs 4 and 5 do not get played and the scoreline is 3-0.</p>
+      <p><strong>Who throws first:</strong> one player per team throws a single dart at the bull before Leg 1 (the bull-off). Closest dart picks whether their team throws first or second in Leg 1. First throw then alternates by leg: whoever threw second in Leg 1 throws first in Leg 2, and so on. If Leg 5 happens, there is a fresh bull-off for it, thrown by the players who did not throw the first one.</p>
+      <p><strong>Throw order in doubles legs:</strong> teammates alternate turns (your A, their A, your B, their B). Lock the order at the start of the leg.</p>
+
+      <h2 style="font-size:24px; margin-top:24px;">How the games work</h2>
+      <p><strong>501 and 301 (the x01 games).</strong> Your team starts at 501 (or 301 in singles). Each turn is three darts, and whatever you score comes off your total. The goal is to reach <strong>exactly zero</strong>, and the dart that gets you there must land in a <strong>double</strong> (the thin outer ring, or the red inner bull which counts as double 25). No double needed to start, straight in. If a turn would take you below zero, or to exactly one, that is a <strong>bust</strong>: the whole turn is wiped and your score resets to where it stood before the turn.</p>
+      <p><strong>Cricket.</strong> Only the numbers 15, 16, 17, 18, 19, 20 and the bull matter. You need three hits on a number to <strong>close</strong> it (the thin triple ring counts as 3 hits, the double ring as 2). Once your team closes a number that the other team has not closed, further hits on it score you points (the number's face value; bull is 25). The winner is the first team to close everything <strong>and</strong> be tied or ahead on points.</p>
+      <div class="callout">
+        <strong>Mercy rule (keeps nights moving):</strong> in any x01 leg, if nobody has finished after each side has thrown 13 turns, the double out requirement drops: from turn 14 you may finish on any segment that lands you exactly on zero. In Cricket, if a leg reaches 20 turns per side, it ends there: the team ahead on points wins it, and if points are level, closest single dart to the bull takes the leg.</div>
+    </section>
+
+    <section class="card" id="scoring">
+      <h2><span class="rule-num">4</span>Scoring, standings, tiebreakers</h2>
+      <p>Win the match, get the W. Standings rank teams by wins. Legs won and lost are tracked too, so a 3-0 beats grinding out 3-2s when it comes to tiebreaks.</p>
+      <p><strong>Tiebreakers, in order:</strong></p>
+      <ol>
+        <li>Head to head result between the tied teams</li>
+        <li>Leg difference (legs won minus legs lost)</li>
+        <li>Total legs won</li>
+        <li>A nine dart shootout: each team throws 9 darts, highest total points wins</li>
+      </ol>
+      <p><strong>Reporting:</strong> the winning team reports the leg score (3-0, 3-1, or 3-2) to the commissioner the same night. Standings on the site get updated weekly.</p>
+      <p><strong>Scorekeeping during play:</strong> the team not throwing keeps score. The thrower confirms the math before pulling their darts; once darts are pulled, the score stands. A dart only counts where its point touches the board, and bounce-outs score nothing. No rethrows for bounce-outs or drops.</p>
+    </section>
+
+    <section class="card" id="playoffs">
+      <h2><span class="rule-num">5</span>Playoffs</h2>
+      <p>The <strong>top 4</strong> teams after the round robin make the playoffs.</p>
+      <p><strong>Semifinals:</strong> 1st seed vs 4th seed, 2nd vs 3rd. Same best of 5 match format as the regular season.</p>
+      <p><strong>The Final:</strong> best of 7 legs, first to 4:</p>
+      <table class="legs-table">
+        <tbody>
+          <tr><th>Leg 1</th><td>Doubles 501</td><td class="muted"></td></tr>
+          <tr><th>Leg 2</th><td>Singles 301</td><td class="muted">#1 vs #1</td></tr>
+          <tr><th>Leg 3</th><td>Singles 301</td><td class="muted">#2 vs #2</td></tr>
+          <tr><th>Leg 4</th><td>Doubles Cricket</td><td class="muted"></td></tr>
+          <tr><th>Leg 5</th><td>Singles 301</td><td class="muted">Crossed: #1 vs their #2</td></tr>
+          <tr><th>Leg 6</th><td>Singles 301</td><td class="muted">Crossed: #2 vs their #1</td></tr>
+          <tr><th>Leg 7</th><td>Doubles 501</td><td class="muted">For everything</td></tr>
+        </tbody>
+      </table>
+      <p>The losing semifinalists are warmly invited to play a third place match nobody will make them play.</p>
+      <p><strong>The champions</strong> get the trophy (to be acquired), their team name in the Hall of Fame on the site forever, and a full year of being insufferable about it.</p>
+    </section>
+
+    <section class="card" id="subs">
+      <h2><span class="rule-num">6</span>Subs and no-shows</h2>
+      <p><strong>Super Sub pool.</strong> Anyone who missed signups, or just wants occasional darts without the weekly commitment, can register as a Super Sub. If your partner cannot make it, grab any Super Sub.</p>
+      <ul class="house-list">
+        <li>A team may use subs in up to <strong>3 regular season matches</strong>. The sub throws in the absent player's slot, singles leg included.</li>
+        <li>No subs in the playoffs unless the opposing team agrees (be cool, people get sick).</li>
+        <li>Same sub twice? Fine. A ringer you flew in from the pub circuit? The commissioner may veto any sub on vibes.</li>
+      </ul>
+      <p><strong>Partner absent, no sub found:</strong> you can still play short-handed. Your absent partner's singles leg is forfeited (opponents take that leg automatically), and in the doubles legs their turns are simply skipped, so your side throws half as often. Heroic wins under these rules earn permanent honor.</p>
+      <p><strong>Full no-show:</strong> 15 minutes of grace, then it is a 3-0 forfeit. Two no-shows in a season and the commissioner may hand your remaining schedule to a Super Sub pair.</p>
+    </section>
+
+    <section class="card" id="house">
+      <h2><span class="rule-num">7</span>House rules and etiquette</h2>
+      <ul class="house-list">
+        <li><strong>Quiet hours are sacred.</strong> Last darts fly by 10 pm. We like living here.</li>
+        <li><strong>Safety:</strong> nobody stands between the oche and the board while anyone is holding darts. Spectators stay behind the thrower.</li>
+        <li>Silence is not required, but no yelling, coughing fits, or interpretive dance during an opponent's throw.</li>
+        <li>Drinks stay behind the oche. Whoever makes the board wall look like a crime scene patches it.</li>
+        <li>House darts are available at the board; bringing your own is fine (steel tip, max 50g, standard stuff).</li>
+        <li>Disputes: scorekeeper's call first, commissioner's call final. The commissioner can be bribed with snacks but will not stay bribed.</li>
+        <li>Kids and dogs welcome as spectators, behind the thrower, ideally quieter than the adults.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="setup">
+      <h2><span class="rule-num">8</span>Board setup (for anyone hosting)</h2>
+      <ul class="house-list">
+        <li><strong>Height:</strong> center of the bull at 5 ft 8 in from the floor.</li>
+        <li><strong>Throw line (the oche):</strong> 7 ft 9¼ in from the face of the board, measured along the floor. Tape works fine. Soft tip board? Use 8 ft even.</li>
+        <li><strong>Protect your walls:</strong> a backboard, cork panel, or sacrificial dartboard surround behind and around the board. Security deposits remember everything.</li>
+        <li>Light the board from above or the sides so the thrower casts no shadow on it.</li>
+        <li>Leave clear floor space: nothing breakable within an arm's length either side of the line between oche and board.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="glossary">
+      <h2><span class="rule-num">9</span>Glossary, so you can talk the talk</h2>
+      <dl class="glossary">
+        <dt>Leg</dt><dd>One complete game (one 501, one 301, or one Cricket). Matches are made of legs.</dd>
+        <dt>Oche</dt><dd>The throw line. Pronounced "OCK-ee". Toeing over it is the fastest way to start an argument.</dd>
+        <dt>Double</dt><dd>The thin outer ring of the board. Worth twice the number. You need one to finish an x01 leg.</dd>
+        <dt>Triple</dt><dd>The thin inner ring. Worth three times the number. Triple 20 is the best single dart on the board (60).</dd>
+        <dt>Bull</dt><dd>The center. Green outer bull is 25, red inner bull is 50 and counts as a double.</dd>
+        <dt>Bust</dt><dd>Scoring past zero, or landing on exactly 1, in an x01 game. Your turn is erased and you sit down quietly.</dd>
+        <dt>Ton</dt><dd>Scoring 100 or more in one turn. Announce it loudly (before 10 pm).</dd>
+        <dt>Mark</dt><dd>One hit on a Cricket number. Three marks close it.</dd>
+        <dt>Bull-off</dt><dd>One dart each at the bull to decide who throws first.</dd>
+        <dt>Flights</dt><dd>The fins on the back of a dart. Also, this club.</dd>
+      </dl>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><a href="index.html">← Back to signup</a></p>
+    <p>Rules can be amended between seasons by a majority of team captains and the commissioner. During a season, the rules are the rules.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

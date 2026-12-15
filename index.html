@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flights Club · Apartment Darts League</title>
+  <meta name="description" content="Sign up for the apartment complex darts league. Two person teams, weekly match nights, zero experience required.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎯</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <svg class="board-mark" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="47" fill="#14181d" stroke="#f2ead8" stroke-width="2"/>
+      <circle cx="50" cy="50" r="34" fill="#f2ead8"/>
+      <circle cx="50" cy="50" r="22" fill="#14181d"/>
+      <circle cx="50" cy="50" r="12" fill="#2e7d4f"/>
+      <circle cx="50" cy="50" r="5.5" fill="#c14433"/>
+    </svg>
+    <p class="season-chip" data-season>Season 1</p>
+    <h1 data-league-name>Flights Club</h1>
+    <p class="tagline" data-tagline>The apartment complex two person darts league</p>
+    <p class="hero-sub">Teams of two. One night a week. No experience needed, that is what the draw is for.</p>
+    <a class="btn btn-big" href="#signup">Put my name in 🎯</a>
+  </header>
+
+  <main>
+
+    <section id="signup" class="card signup-card">
+      <h2>Sign up</h2>
+      <p>Just your name. That is the whole form. Teams get drawn at launch night so you do not need a partner, a set of darts, or any idea what "double out" means.</p>
+      <form id="signup-form" autocomplete="off">
+        <label for="player-name">Your name</label>
+        <div class="form-row">
+          <input id="player-name" name="name" type="text" inputmode="text" maxlength="60" placeholder="e.g. Sam from 3C" required>
+          <button type="submit" class="btn">I'm in</button>
+        </div>
+        <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p id="signup-msg" class="signup-msg" role="status"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>How the league works</h2>
+      <ol class="steps">
+        <li>
+          <strong>Sign up above.</strong>
+          <span>Everyone enters solo. Signups close right before launch night.</span>
+        </li>
+        <li>
+          <strong>Launch night: teams get drawn.</strong>
+          <span>Everyone throws 9 darts to set a rough seeding, then top seeds are paired with bottom seeds. Sharks get anchors, rookies get carried. Every team has a real shot.</span>
+        </li>
+        <li>
+          <strong>Play one match a week.</strong>
+          <span>Round robin season, best of 5 legs per match, then top 4 teams hit the playoffs.</span>
+        </li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Match night: best of 5 legs</h2>
+      <p>First team to win 3 legs takes the match. A full match runs about an hour.</p>
+      <table class="legs-table">
+        <tbody>
+          <tr><th>Leg 1</th><td>Doubles 501</td><td class="muted">Both teams, alternating throwers</td></tr>
+          <tr><th>Leg 2</th><td>Singles 301</td><td class="muted">Your #1 vs their #1</td></tr>
+          <tr><th>Leg 3</th><td>Singles 301</td><td class="muted">Your #2 vs their #2</td></tr>
+          <tr><th>Leg 4</th><td>Doubles Cricket</td><td class="muted">15 through 20 plus bull</td></tr>
+          <tr><th>Leg 5</th><td>Doubles 301</td><td class="muted">Only if it is 2 legs to 2. Sudden death.</td></tr>
+        </tbody>
+      </table>
+      <p>Never played? The <a href="rules.html">full rules page</a> explains every game in plain English, plus the mercy rule that keeps beginner legs from lasting all night.</p>
+      <a class="btn btn-ghost" href="rules.html">Read the full league rules</a>
+    </section>
+
+    <section class="card">
+      <h2>Who's in</h2>
+      <p id="roster-count" class="muted"></p>
+      <ul id="roster" class="chips"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Teams</h2>
+      <div id="teams"></div>
+    </section>
+
+    <section class="card">
+      <h2>Schedule &amp; standings</h2>
+      <div id="schedule"></div>
+      <div id="standings"></div>
+    </section>
+
+    <section class="card house-card">
+      <h2>House notes</h2>
+      <ul class="house-list">
+        <li>League night, time, and board location get announced once signups close.</li>
+        <li>House darts live at the board. Bring your own if you are fancy.</li>
+        <li>The team not throwing keeps score. Scores get confirmed before darts are pulled.</li>
+        <li>Quiet hours are real: last darts fly by 10 pm.</li>
+        <li>Nobody ever stands between the thrower and the board. Ever.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <div id="champions"></div>
+    <p>Run by your neighbors, for your neighbors. Questions? You know where we live.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
