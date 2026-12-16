@@ -4,14 +4,14 @@
   "season": "Season 1 · Winter 2027",
   "signupOpen": true,
   "players": [
-    "Yash",
-    "Test Manual (ignore)"
+    "Yash"
   ],
   "teams": [],
   "schedule": [],
   "results": [],
   "champions": [],
   "roster_exclude": [
-    "Test Signup (ignore)"
+    "Test Signup (ignore)",
+    "Test Manual (ignore)"
   ]
 }
