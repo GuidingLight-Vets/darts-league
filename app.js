@@ -195,8 +195,6 @@ function initSignup() {
     history.replaceState(null, "", window.location.pathname + "#signup");
   }
 
-  /* Relay endpoint, base64 to keep the address out of plain-text scrapes. */
-  form.action = "https://formsubmit.co/" + atob("eWFzaHVhLmJyb29tZmllbGRAZ21haWwuY29t");
 
   form.addEventListener("submit", () => {
     const name = $("#player-name").value.trim();
