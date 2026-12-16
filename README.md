@@ -1,4 +1,4 @@
-# Flights Club · Apartment Darts League
+# Lia Darts League
 
 Static site for the apartment complex two person darts league. Signup, league format, roster, schedule, and standings in one place.
 

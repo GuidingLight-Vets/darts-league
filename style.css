@@ -37,15 +37,17 @@ body {
 }
 
 .board-mark {
+  display: block;
   width: 84px;
   height: 84px;
-  margin-bottom: 14px;
+  margin: 0 auto 14px;
   filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.5));
 }
 
 .season-chip {
-  display: inline-block;
-  margin: 0 0 10px;
+  display: block;
+  width: fit-content;
+  margin: 0 auto 10px;
   padding: 4px 14px;
   border: 1px solid var(--gold);
   border-radius: 999px;

@@ -1,4 +1,4 @@
-/* Flights Club league site */
+/* Lia Darts League site */
 
 const $ = (sel) => document.querySelector(sel);
 
