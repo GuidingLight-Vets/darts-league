@@ -9,5 +9,8 @@
   "teams": [],
   "schedule": [],
   "results": [],
-  "champions": []
+  "champions": [],
+  "roster_exclude": [
+    "Test Signup (ignore)"
+  ]
 }

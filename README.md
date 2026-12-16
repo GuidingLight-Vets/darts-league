@@ -41,6 +41,20 @@ Add schedule weeks and results as the season runs:
 
 Standings are computed from `results` automatically (wins, then leg difference, then legs won).
 
+## Manual roster control
+
+`tools/roster.py` edits the roster and pushes in one step (run from this folder or anywhere):
+
+```sh
+python tools/roster.py list
+python tools/roster.py add "Sam R."
+python tools/roster.py remove "Sam R."
+python tools/roster.py rename "Yash" "Yashua B."
+python tools/roster.py            # interactive menu
+```
+
+An hourly automation also imports new signups from the Web3Forms dashboard. The two coexist via `roster_exclude` in `data/league.json`: anyone you remove or rename-away gets parked there so the automation never re-imports them. You can also just edit `data/league.json` on github.com and commit; pull before local edits afterward.
+
 ## Local preview
 
 ```sh
