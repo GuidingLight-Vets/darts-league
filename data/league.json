@@ -3,7 +3,9 @@
   "tagline": "Two person teams. Apartment complex glory.",
   "season": "Season 1 · Winter 2027",
   "signupOpen": true,
-  "players": [],
+  "players": [
+    "Yash"
+  ],
   "teams": [],
   "schedule": [],
   "results": [],
